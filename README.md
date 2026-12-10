@@ -1,4 +1,4 @@
-# Wanderlust Travel Agency: Bootstrap Components Checkpoint
+# Al-Fatah Travel Agency: Bootstrap Components Checkpoint
 
 A responsive landing page for a travel agency, built with **HTML**, **CSS** and **Bootstrap 5** as part of my GoMyCode checkpoint. 
 
